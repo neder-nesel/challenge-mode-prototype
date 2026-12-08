@@ -45,7 +45,7 @@ a{color:#1899D6}a:hover{color:#1480B5}
 <h2 class="pop" style="margin: 12px 0 0; font-size: 46px; line-height: 1.08; font-weight: 900; color: #58A700">You aced it!</h2>
 <p style="margin: 12px 0 0; font-size: 28px; line-height: 1.18; font-weight: 900; color: #3C3C3C">Ready for a challenge?!</p>
 <div style="width: 100%; box-sizing: border-box; margin-top: 24px; border-style: solid; border-color: #E5E5E5; border-width: 2px 2px 4px 2px; border-radius: 18px; padding: 16px 12px 18px; display: flex; flex-direction: column; align-items: center; gap: 4px">
-<p style="margin: 0; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: #6F6F6F">UNIT 9 · LESSON 3 · CHALLENGE</p>
+<p style="margin: 0; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: #6F6F6F">UNIT 9 · LESSON 2 · CHALLENGE</p>
 <p style="margin: 0; font-size: 20px; font-weight: 900; color: #3C3C3C">Talk about the weather</p>
 <div style="margin-top: 12px; display: flex; align-items: flex-start; justify-content: center; gap: 14px">
 <div style="width: 110px; display: flex; flex-direction: column; align-items: center; gap: 6px">
@@ -65,6 +65,26 @@ a{color:#1899D6}a:hover{color:#1480B5}
 </div>
 <button onClick="{{ accept }}" style="width: 100%; height: 52px; border: none; border-radius: 16px; background: #58CC02; box-shadow: 0 4px 0 #58A700; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 900; letter-spacing: 0.06em; cursor: pointer">TAKE THE CHALLENGE</button>
 <button onClick="{{ notNow }}" style="width: 100%; height: 44px; margin-top: 8px; border: none; background: none; color: #1899D6; font-family: inherit; font-size: 15px; font-weight: 900; letter-spacing: 0.06em; cursor: pointer">NOT NOW</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}">
+<div class="rise" style="position: absolute; inset: 0; box-sizing: border-box; padding: 56px 20px 26px; display: flex; flex-direction: column">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px">
+<span style="background: #EEF2F7; color: #5F6B78; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; padding: 6px 12px; border-radius: 10px">YOUR OPPONENT</span>
+<h2 class="pop" style="margin: 4px 0 0; font-size: 34px; line-height: 1.1; font-weight: 900; color: #3C3C3C">Meet your Ghost</h2>
+<div style="width: 110px; height: 110px; flex: none; box-sizing: border-box; border-radius: 55px; background: #EEF2F7; border: 4px dashed #8A96A3; display: flex; align-items: center; justify-content: center; margin-top: 6px" aria-hidden="true"><svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7v10.5l2.33-1.75L9.67 20.5 12 18.75l2.33 1.75 2.34-1.75L19 20.5V10a7 7 0 0 0-7-7z" fill="#FFFFFF" stroke="#5F6B78" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="9.5" cy="10.5" r="1.3" fill="#5F6B78"></circle><circle cx="14.5" cy="10.5" r="1.3" fill="#5F6B78"></circle></svg></div>
+<p style="margin: 0; font-size: 16px; font-weight: 800; color: #6F6F6F">A typical learner at your level</p>
+<div style="width: 100%; box-sizing: border-box; margin-top: 8px; border-style: solid; border-color: #E5E5E5; border-width: 2px 2px 4px 2px; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; text-align: left">
+<p style="margin: 0; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: #6F6F6F">THE RULES</p>
+<div style="display: flex; align-items: center; gap: 12px"><div style="width: 34px; height: 34px; flex: none; border-radius: 17px; background: #58CC02; color: #FFFFFF; font-size: 14px; font-weight: 900; display: flex; align-items: center; justify-content: center">10</div><span style="font-size: 16px; font-weight: 800; color: #4B4B4B">Same 10 exercises for both of you</span></div>
+<div style="display: flex; align-items: center; gap: 12px"><div style="width: 34px; height: 34px; flex: none; border-radius: 17px; background: #FF9600; color: #FFFFFF; font-size: 14px; font-weight: 900; display: flex; align-items: center; justify-content: center">+1</div><span style="font-size: 16px; font-weight: 800; color: #4B4B4B">1 point per correct first try</span></div>
+<div style="display: flex; align-items: center; gap: 12px"><div style="width: 34px; height: 34px; flex: none; border-radius: 17px; background: #1CB0F6; color: #FFFFFF; font-size: 14px; font-weight: 900; display: flex; align-items: center; justify-content: center">✓</div><span style="font-size: 16px; font-weight: 800; color: #4B4B4B">See the Ghost’s answer each round</span></div>
+<div style="display: flex; align-items: center; gap: 12px"><div style="width: 34px; height: 34px; flex: none; border-radius: 17px; background: #CE82FF; color: #FFFFFF; font-size: 14px; font-weight: 900; display: flex; align-items: center; justify-content: center">★</div><span style="font-size: 16px; font-weight: 800; color: #4B4B4B">Highest score wins · no timer</span></div>
+</div>
+<div style="width: 100%; box-sizing: border-box; border: 2px solid #84D8FF; border-radius: 16px; background: #DDF4FF; padding: 12px 16px; display: flex; align-items: center; gap: 12px; text-align: left"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11l4 5-9.5 11L2.5 9z" fill="#1CB0F6"/><path d="M2.5 9h19M8.3 9 12 20l3.7-11M6.5 4l1.8 5M17.5 4l-1.8 5" stroke="#FFFFFF" stroke-width="1" fill="none"/></svg><span style="font-size: 16px; font-weight: 900; color: #1480B5">Win to earn 10 bonus gems</span></div>
+</div>
+<button onClick="{{ start }}" style="width: 100%; height: 52px; border: none; border-radius: 16px; background: #58CC02; box-shadow: 0 4px 0 #58A700; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 900; letter-spacing: 0.06em; cursor: pointer">START CHALLENGE</button>
 </div>
 </sc-if>
 
@@ -198,17 +218,19 @@ a{color:#1899D6}a:hover{color:#1480B5}
 <div style="width: 64px; height: 64px; flex: none; box-sizing: border-box; border-radius: 32px; background: #EEF2F7; border: 3px dashed #8A96A3; display: flex; align-items: center; justify-content: center" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7v10.5l2.33-1.75L9.67 20.5 12 18.75l2.33 1.75 2.34-1.75L19 20.5V10a7 7 0 0 0-7-7z" fill="#FFFFFF" stroke="#5F6B78" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="9.5" cy="10.5" r="1.3" fill="#5F6B78"></circle><circle cx="14.5" cy="10.5" r="1.3" fill="#5F6B78"></circle></svg></div>
 </div>
 <sc-if value="{{ win }}" hint-placeholder-val="{{ true }}"><h2 class="pop" style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 900; color: #58A700">Challenge won!</h2></sc-if>
+<sc-if value="{{ draw }}" hint-placeholder-val="{{ false }}"><h2 class="pop" style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 900; color: #1480B5">It’s a draw!</h2></sc-if>
 <sc-if value="{{ lose }}" hint-placeholder-val="{{ false }}"><h2 class="pop" style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 900; color: #CC7A00">So close!</h2></sc-if>
-<sc-if value="{{ win }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; color: #6F6F6F">You beat the ghost and finished Lesson 3. You can now describe the weather in full sentences.</p></sc-if>
-<sc-if value="{{ lose }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; color: #6F6F6F">The ghost won this time, but Lesson 3 is complete. Your progress counts either way.</p></sc-if>
+<sc-if value="{{ win }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; color: #6F6F6F">You beat the Ghost on a harder version of this lesson.</p></sc-if>
+<sc-if value="{{ draw }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; color: #6F6F6F">Equal scores. You held your own on a harder version of this lesson.</p></sc-if>
+<sc-if value="{{ lose }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 17px; line-height: 1.4; font-weight: 700; color: #6F6F6F">The Ghost won this time, but you practiced this lesson at a harder level.</p></sc-if>
 <div style="display: flex; gap: 10px; width: 100%">
-<div style="flex: 1; border: 2px solid #FFC800; border-radius: 16px; overflow: hidden; background: #FFC800"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #5C4100; padding: 4px 0">TOTAL XP</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #A86F00">+40</div></div>
-<div style="flex: 1; border: 2px solid #58CC02; border-radius: 16px; overflow: hidden; background: #58CC02"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #FFFFFF; padding: 4px 0">ADVANCED</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #4A8F00">{{ advLabel }}</div></div>
-<div style="flex: 1; border: 2px solid #1CB0F6; border-radius: 16px; overflow: hidden; background: #1CB0F6"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #FFFFFF; padding: 4px 0">TODAY</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #1480B5">2 lessons</div></div>
+<div style="flex: 1; border: 2px solid #1CB0F6; border-radius: 16px; overflow: hidden; background: #1CB0F6"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #FFFFFF; padding: 4px 0">BONUS GEMS</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #1480B5">{{ gemLabel }}</div></div>
+<div style="flex: 1; border: 2px solid #58CC02; border-radius: 16px; overflow: hidden; background: #58CC02"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #FFFFFF; padding: 4px 0">ACCURACY</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #4A8F00">{{ accLabel }}</div></div>
+<div style="flex: 1; border: 2px solid #FF9600; border-radius: 16px; overflow: hidden; background: #FF9600"><div style="font-size: 11px; font-weight: 900; letter-spacing: 0.08em; color: #FFFFFF; padding: 4px 0">SPEAKING</div><div style="background: #FFFFFF; border-radius: 13px; padding: 10px 0; font-size: 19px; font-weight: 900; color: #B45F00">{{ spkLabel }}</div></div>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.4; font-weight: 700; color: #6F6F6F">{{ rematchText }}</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; font-weight: 700; color: #6F6F6F">{{ xpText }}</p>
 </div>
-<button onClick="{{ toEnd }}" style="width: 100%; height: 50px; border: none; border-radius: 16px; background: #1CB0F6; box-shadow: 0 4px 0 #1899D6; color: #FFFFFF; font-family: inherit; font-size: 16px; font-weight: 900; letter-spacing: 0.06em; cursor: pointer">CLAIM XP</button>
+<button onClick="{{ toEnd }}" style="width: 100%; height: 50px; border: none; border-radius: 16px; background: #1CB0F6; box-shadow: 0 4px 0 #1899D6; color: #FFFFFF; font-family: inherit; font-size: 16px; font-weight: 900; letter-spacing: 0.06em; cursor: pointer">CONTINUE</button>
 </div>
 </sc-if>
 
@@ -229,33 +251,37 @@ a{color:#1899D6}a:hover{color:#1480B5}
 
 <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; color: #6F6F6F">CLICKABLE PROTOTYPE · TAP THROUGH THE PHONE</p>
-<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 900; color: #3C3C3C">Challenge Mode: turn a perfect lesson into forward progress</h1>
+<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 900; color: #3C3C3C">Challenge Mode: turn a perfect lesson into real mastery</h1>
 <div style="background: #FFFFFF; border: 2px solid #E5E5E5; border-bottom-width: 4px; border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
-<div><p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #4A8F00">OBJECTIVE</p><p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; font-weight: 800">More learners learning well, every day.</p></div>
+<div><p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #4A8F00">OBJECTIVE</p><p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; font-weight: 800">Deeper mastery of what they just learned.</p></div>
 <div><p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #4A8F00">PRIMARY KPI</p><p style="margin: 2px 0 0; font-size: 15px; line-height: 1.4; font-weight: 800">TSLW per eligible learner. Path lessons count in full; other practice counts at half.</p></div>
-<div><p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #4A8F00">GUARDRAILS</p><p style="margin: 2px 0 0; font-size: 14px; line-height: 1.4; font-weight: 700; color: #4B4B4B">D14 retention · active days · accuracy per exercise · churn after a loss</p></div>
+<div><p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #4A8F00">GUARDRAILS</p><p style="margin: 2px 0 0; font-size: 14px; line-height: 1.4; font-weight: 700; color: #4B4B4B">CURR · D14 retention · accuracy · mastery · monetization · gems economy · path lessons completed per learner</p></div>
 </div>
 <div style="background: #FFFFFF; border: 2px solid #E5E5E5; border-bottom-width: 4px; border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; min-height: 0">
-<p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #1480B5">STEP {{ stepNo }} OF 7</p>
+<p style="margin: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: #1480B5">STEP {{ stepNo }} OF 8</p>
 <sc-if value="{{ is0 }}" hint-placeholder-val="{{ true }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Today's real ending</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Duolingo's actual "Lesson complete" screen, from Neder's recording. Next today: XP, a Super promo, and "See you tomorrow." Continuing is easy, but nothing makes it meaningful.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4B4B4B"><strong>Challenge Mode appears only when:</strong> active 5 of the last 7 days · persistently low daily learning · high first-try accuracy at this level · eligible next lesson · enough energy · max one offer a day.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4B4B4B"><strong>Challenge Mode appears only when:</strong> active 5 of the last 7 days · persistently low daily learning · high first-try accuracy at this level · eligible current lesson · enough energy · max one offer a day.</p>
 </sc-if>
 <sc-if value="{{ is1 }}" hint-placeholder-val="{{ false }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Celebrate the win, then invite</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">The screen leads with the learner's win, then one question: ready for a challenge? The You-vs-Ghost card gives the context at a glance; the scoring rules come on the next screen. Where Duolingo shows extra hard exercises after a perfect lesson, Challenge Mode takes that slot. Shown only with enough energy to finish. "Not now" ends offers until tomorrow.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">KPI: turns a finished day into a path lesson, which TSLW counts in full.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">KPI: turns an easy finished lesson into harder practice on the same lesson, which counts toward TSLW.</p>
+</sc-if>
+<sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Meet your Ghost</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">A short rules card before the first exercise: same 10 exercises for both, 1 point per correct first try, the Ghost's answer shown each round, highest score wins, no timer. The bonus gems are stated up front. Equal scores are a draw.</p>
 </sc-if>
 <sc-if value="{{ is3 }}" hint-placeholder-val="{{ false }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Same lesson UX, plus a scorecard</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">The familiar word-bank exercise. The only additions are the You–Ghost scorecard and the ghost's result in the feedback sheet. Points only for first-try correct, so rushing doesn't pay. Try a wrong order to see the other path.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B"><strong>The ghost is simulated, not a person.</strong> Duolingo's model already predicts how likely a learner at your level is to get each exercise right. The ghost's answers are drawn from those odds when the challenge starts and locked, tuned for a 50–60% win chance.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">The familiar word-bank exercise. The only additions are the You–Ghost scorecard and the ghost's result in the feedback sheet. 1 point per correct, unassisted first try, so rushing doesn't pay. Try a wrong order to see the other path.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B"><strong>The ghost is simulated, not a person.</strong> Duolingo's model already predicts how likely a learner at your level is to get each exercise right. The ghost's answers are drawn from those odds when the challenge starts and locked, tuned so the learner wins roughly 60–70% of the time.</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">Guardrail: accuracy per exercise.</p>
 </sc-if>
 <sc-if value="{{ is4 }}" hint-placeholder-val="{{ false }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Advanced items stretch the learner</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Speaking and long sentences are worth 2 points: the skills a quick, easy lesson rarely touches. "Can't speak now" swaps in a long-sentence item of the same value.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Speaking and long sentences stretch the same lesson: skills a quick, easy lesson rarely touches. Each correct first try is still 1 point. "Can't speak now" swaps in a long-sentence item.</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">Delight: the ghost slips here, and the learner takes the lead.</p>
 </sc-if>
 <sc-if value="{{ is5 }}" hint-placeholder-val="{{ false }}">
@@ -264,8 +290,8 @@ a{color:#1899D6}a:hover{color:#1480B5}
 </sc-if>
 <sc-if value="{{ is6 }}" hint-placeholder-val="{{ false }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Learning first, score second</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Built on Duolingo's own lesson-complete pattern: score, stat tiles, Claim XP. Win or lose, the lesson completes when mastery is shown. A loss offers a rematch in 3 days, which doubles as spaced review.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">Guardrail: churn after a loss.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Built on Duolingo's own lesson-complete pattern: score and stat tiles. A win earns 10 bonus gems (configurable, max one bonus reward per learner per day). XP is a flat amount equal to a standard lesson, win or lose, added automatically, so there is nothing to claim.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">Guardrail: D14 retention and gems economy.</p>
 </sc-if>
 <sc-if value="{{ endNotNow }}" hint-placeholder-val="{{ false }}">
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Declining costs nothing</h3>
@@ -273,9 +299,9 @@ a{color:#1899D6}a:hover{color:#1480B5}
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">Guardrail: D14 retention must not drop.</p>
 </sc-if>
 <sc-if value="{{ endDone }}" hint-placeholder-val="{{ false }}">
-<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Same goodbye, twice the learning</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Back to Duolingo's real streak screen. Nothing else in the flow changed; the learner simply moved one lesson forward on the path instead of stopping.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">KPI: full-weight path minutes added to TSLW. Test: current flow vs. harder lesson without the ghost vs. Challenge Mode.</p>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 900">Same goodbye, deeper learning</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4B4B4B">Back to Duolingo's real streak screen. Nothing else in the flow changed; the learner practiced the same lesson at a harder level instead of stopping.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A8F00; font-weight: 800">KPI: extra learning minutes added to TSLW. Test: current flow vs. Challenge Mode.</p>
 </sc-if>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
@@ -318,13 +344,15 @@ class Component extends DCLogic {
     const ok1 = st.c1 && answer === "Tomorrow it's going to be sunny";
     const ok2 = st.c2 && (st.mode === 'speak' ? st.spoke : st.a2 === 2);
     const ok3 = st.c3 && st.a3 === 1;
-    const you = (ok1 ? 1 : 0) + (ok2 ? 2 : 0) + (ok3 ? 2 : 0);
-    const maya = (st.c1 ? 1 : 0) + (st.c3 ? 2 : 0);
-    const finalYou = you + 4;
+    const you = (ok1 ? 1 : 0) + (ok2 ? 1 : 0) + (ok3 ? 1 : 0);
+    const maya = (st.c1 ? 1 : 0) + (st.c3 ? 1 : 0);
+    const finalYou = you + 6;
     const finalMaya = maya + 5;
     const advMiss = (st.c2 && !ok2 ? 1 : 0) + (st.c3 && !ok3 ? 1 : 0);
-    const win = finalYou > finalMaya || (finalYou === finalMaya && advMiss < 1);
-    const lead2 = st.c2 && ((ok1 ? 1 : 0) + (ok2 ? 2 : 0)) > (st.c1 ? 1 : 0);
+    const win = finalYou > finalMaya;
+    const draw = finalYou === finalMaya;
+    const lose = finalYou < finalMaya;
+    const lead2 = st.c2 && ((ok1 ? 1 : 0) + (ok2 ? 1 : 0)) > (st.c1 ? 1 : 0);
 
     const tileBase = 'height:42px;padding:0 12px;border-radius:12px;font-family:inherit;font-size:16px;font-weight:700;border-style:solid;border-width:2px 2px 4px 2px;';
     const bankTiles = bank.map((w, i) => {
@@ -347,12 +375,13 @@ class Component extends DCLogic {
     if (s === 4 && st.c2) fb = { ok: ok2, title: ok2 ? (st.mode === 'speak' ? 'Great speaking!' : 'Excellent!') : 'Not quite', answer: "In the afternoon it's going to rain, so take an umbrella.", ghostOk: false, next: () => this.setState({ s: 5 }) };
     if (s === 5 && st.c3) fb = { ok: ok3, title: ok3 ? 'Amazing!' : 'Not quite', answer: "In the morning it's cold, but in the afternoon it's going to be hot.", ghostOk: true, next: () => this.setState({ s: 6 }) };
 
-    const stepNo = s >= 3 ? s : s + 1;
+    const stepNo = s + 1;
     const right = [1, 4, 6, 5, 2, 0];
     const all = { sel: right, c1: true, spoke: true, c2: true, a3: 1, c3: true };
     const presets = [
       {},
       { s: 1 },
+      { s: 2 },
       { s: 3 },
       { s: 4, sel: right, c1: true },
       { s: 5, sel: right, c1: true, spoke: true, c2: true },
@@ -375,7 +404,7 @@ class Component extends DCLogic {
       is0: s === 0, is1: s === 1, is2: s === 2, is3: s === 3, is4: s === 4, is5: s === 5, is6: s === 6, is7: s === 7,
       isItem: s >= 3 && s <= 5,
       barStyle, you, maya, finalYou, finalMaya,
-      win, lose: !win,
+      win, draw, lose,
       stepNo, steps, bankTiles, answerTiles,
       opts2: this.options(["In the afternoon it rained, so I took an umbrella.", "This afternoon it's sunny, so leave the umbrella at home.", "In the afternoon it's going to rain, so take an umbrella."], { a: 'a2', c: 'c2' }, st.a2, st.c2, 2),
       opts3: this.options(["In the morning it's hot, but in the afternoon it's going to be cold.", "In the morning it's cold, but in the afternoon it's going to be hot.", "Tomorrow morning it's going to be cold and rainy."], { a: 'a3', c: 'c3' }, st.a3, st.c3, 1),
@@ -398,15 +427,17 @@ class Component extends DCLogic {
       fbNext: fb ? fb.next : () => {},
       fbBtnLabel: fb ? (fb.ok ? (s === 5 ? 'SEE RESULT' : 'CONTINUE') : 'GOT IT') : '',
       fbBtnStyle: btnBase + (fb && fb.ok ? 'background:#58CC02;box-shadow:0 4px 0 #58A700;' : 'background:#FF4B4B;box-shadow:0 4px 0 #EA2B2B;'),
-      advLabel: ((ok2 ? 1 : 0) + (ok3 ? 1 : 0)) + ' of 2',
-      rematchText: win ? 'Race this ghost again in 3 days to lock in what you learned.' : 'A rematch unlocks in 3 days: a quick review of what you missed.',
+      gemLabel: win ? '+10' : 'None',
+      accLabel: Math.round(finalYou * 10) + '%',
+      spkLabel: st.mode === 'speak' ? (3 + (ok2 ? 1 : 0)) + ' of 5' : '3 of 4',
+      xpText: 'XP: a flat amount, same as a standard lesson, added automatically.',
       endNotNow: s === 7 && st.viaNotNow,
       endDone: s === 7 && !st.viaNotNow,
       endTag: st.viaNotNow ? "Real screen · today's goodbye, unchanged" : 'Real screen · same goodbye, one lesson further',
       showConfetti: s === 1 || (s === 4 && lead2) || (s === 6 && win),
       confetti,
       goOffer: () => this.setState({ s: 1 }),
-      accept: () => this.setState({ s: 3 }),
+      accept: () => this.setState({ s: 2 }),
       notNow: () => this.setState({ s: 7, viaNotNow: true }),
       start: () => this.setState({ s: 3 }),
       quit: () => { if (this.timer) clearTimeout(this.timer); this.setState({ s: 7, viaNotNow: true, listening: false }); },
